@@ -1,0 +1,107 @@
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+input {
+  padding: 6px;
+  margin-right: 5px;
+}
+
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+ul {
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #074a8d;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+/* App container */
+.app {
+  background: rgb(90, 14, 14);
+  width: 190px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Inputs section */
+.form-group {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  background: #1a4471;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1f1f1;
+  padding: 7px;
+  margin-bottom: 5px;
+  border-radius: 4px;
+}
+
+li button {
+  background: red;
+  padding: 5px 8px;
+}
+
+li button:hover {
+  background: darkred;
+}
+
+.average {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+}
